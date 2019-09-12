@@ -1,0 +1,13 @@
+{
+  "name": "minecraft-limbo-lobby",
+  "version": "a 0.1",
+  "description": "Minimal lobby server for Minecraft: Java Edition",
+  "main": "main.js",
+  "repository": "github:pblop/minecraft-limbo-lobby",
+  "author": {
+    "name": "pablo",
+    "url": "https://pabli.to"
+  },
+  "license": "MIT",
+  "private": true
+}
